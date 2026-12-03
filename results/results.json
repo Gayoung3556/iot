@@ -1,0 +1,117 @@
+{
+  "epochs": 5,
+  "batch": 32,
+  "seed": 10,
+  "exp1": {
+    "patients": 47,
+    "train_beats": 85615,
+    "test_beats": 21404,
+    "shared_patients": 47,
+    "test_beats_with_patient_in_train_pct": 100.0,
+    "nn_same_patient_pct": 84.2,
+    "nn_chance_pct": 2.1
+  },
+  "exp2": [
+    {
+      "name": "① 무작위 분할",
+      "train_beats": 80435,
+      "test_beats": 20109,
+      "minutes": 34.3,
+      "accuracy": 98.64,
+      "macro_f1": 88.68,
+      "recall_N": 99.82,
+      "recall_S": 84.01,
+      "recall_V": 93.59,
+      "recall_F": 62.34,
+      "cm": [
+        [
+          17952,
+          27,
+          4,
+          2,
+          0
+        ],
+        [
+          88,
+          473,
+          2,
+          0,
+          0
+        ],
+        [
+          46,
+          32,
+          1314,
+          12,
+          0
+        ],
+        [
+          51,
+          0,
+          7,
+          96,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "shared_patients": 44
+    },
+    {
+      "name": "② 환자 단위 분할",
+      "train_beats": 50926,
+      "test_beats": 49618,
+      "minutes": 23.6,
+      "accuracy": 93.76,
+      "macro_f1": 46.83,
+      "recall_N": 99.77,
+      "recall_S": 3.48,
+      "recall_V": 74.41,
+      "recall_F": 0.0,
+      "cm": [
+        [
+          44067,
+          45,
+          58,
+          0,
+          0
+        ],
+        [
+          1770,
+          64,
+          3,
+          0,
+          0
+        ],
+        [
+          746,
+          58,
+          2393,
+          19,
+          0
+        ],
+        [
+          378,
+          1,
+          9,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "shared_patients": 0
+    }
+  ],
+  "allN_DS2": 89.02
+}
